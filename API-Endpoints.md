@@ -88,7 +88,7 @@ Response:
         }
     ]
 }
- 
+```
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/followers`
 
 **Available Methods**\
@@ -108,23 +108,23 @@ Format of friend request:
 {
     "type": "Follow",      
     "summary":"Dylan1 wants to follow you",
-    "actor":{
-        displayName: "Dylan1"
-        github: ""
-        host: "https://newconnection-server.herokuapp.com/"
-        id: "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34"
-        profileImage: "https://avatars.githubusercontent.com/u/69830467?v=4"
-        type: "author"
-        url: "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34"
+    "actor": {
+        "displayName": "Dylan1"
+        "github": ""
+        "host": "https://newconnection-server.herokuapp.com/"
+        "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34"
+        "profileImage": "https://avatars.githubusercontent.com/u/69830467?v=4"
+        "type": "author"
+        "url": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34"
     },
-    "object":{
-        displayName: "Neel"
-        github: ""
-        host: "https://newconnection-server.herokuapp.com/"
-        id: "https://newconnection-server.herokuapp.com/api/v1/author/fc4ee737-3b44-4340-bece-e09868bba257"
-        profileImage: "https://avatars.githubusercontent.com/u/44443467?v=4"
-        type: "author"
-        url: "https://newconnection-server.herokuapp.com/api/v1/author/fc4ee737-3b44-4340-bece-e09868bba257"
+    "object": {
+        "displayName": "Neel",
+        "github": "",
+        "host": "https://newconnection-server.herokuapp.com/",
+        "id": "https://newconnection-server.herokuapp.com/api/v1/author/fc4ee737-3b44-4340-bece-e09868bba257",
+        "profileImage": "https://avatars.githubusercontent.com/u/44443467?v=4",
+        "type": "author",
+        "url": "https://newconnection-server.herokuapp.com/api/v1/author/fc4ee737-3b44-4340-bece-e09868bba257",
     }
 }
 ```
