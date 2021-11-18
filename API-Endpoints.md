@@ -5,7 +5,7 @@
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/authors/`
 
-**Available Methods**\
+**Available Methods**
 `GET` - Retrieve all profiles on the server paginated
 
 **Query Parameters**\
@@ -44,7 +44,7 @@ Response:
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/`
 
-**Available Methods**\
+**Available Methods**
 `GET` - retrieve their profile\
 `POST` - update profile
 
@@ -68,7 +68,7 @@ Response:
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/followers`
 
-**Available Methods**\
+**Available Methods**
 `GET` -  Get a list of authors who are their followers
 
 Response:
@@ -91,7 +91,7 @@ Response:
 ```
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/followers`
 
-**Available Methods**\
+**Available Methods**
 `GET` - Check if follower (This returns 'True' or 'False')\
 `PUT` - Add a follower (must be authenticated)
 `DELETE` - Remove a follower
@@ -134,14 +134,14 @@ Format of friend request:
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}`
 
-**Available Methods**\
+**Available Methods**
 `GET` - Get the public post\
 `POST` - update the post (must be authenticated)\
 `DELETE` - Remove the post\
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/`
 
-**Available Methods**\
+**Available Methods**
 `GET` - Get recent posts of author (paginated)\
 `POST` - Create a new post with a generated post_id\
 
@@ -200,7 +200,7 @@ Response:
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}/comments`
 
-**Available Methods**\
+**Available Methods**
 `GET` - Get comments of the post\
 `POST` - Add a comment to the post
 
@@ -240,17 +240,17 @@ Response:
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/inbox/`
 
-**Available Methods**\
+**Available Methods**
 * `POST` - Send a like object to {AUTHOR_ID}\
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}/likes/`
 
-**Available Methods**\
+**Available Methods**
 * `GET` - Get a list of likes from author others on the author_ids post\
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}/likes/`
 
-**Available Methods**\
+**Available Methods**
 * `GET` - Get a list of likes from a comment on a specific post\
 
 Example like object:
@@ -278,7 +278,7 @@ Example like object:
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/liked/`
 
-**Available Methods**\
+**Available Methods**
 * `GET` - Get list of what public things the author liked (list of likes originating from this author)\
 
 Example liked object:
@@ -311,7 +311,7 @@ Example liked object:
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/inbox/`
 
-**Available Methods**\
+**Available Methods**
 * `GET` - If authenticated, get the list of posts sent to the {AUTHOR_ID}\
 * `POST` - Send a post to the author. A post can either be a 'post', 'follow' or 'like'\
 * `DELETE` - clear the inbox
@@ -350,4 +350,5 @@ Response:
                 "profileImage": "https://avatars.githubusercontent.com/u/83198532?v=4"
              }
         }
+    ]
 }
