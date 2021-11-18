@@ -152,6 +152,7 @@ Format of friend request:
 Response:
 
 ```json
+[
     {
         "type": "post",
         "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34/posts/5d866d62-3d19-4c3d-ac63-2bed578e5da2",
@@ -194,3 +195,43 @@ Response:
     }
 ]
 ```
+
+## Comments
+
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}/comments`
+
+**Available Methods**\
+`GET` - Get comments of the post\
+`POST` - Add a comment to the post
+
+**Query Parameters**\
+`page`: How many pages\
+`size`: how big is a page
+
+Response:
+
+```json
+{
+    "type": "comments",
+    "comments": [
+        {
+            "type": "comment",
+            "author": {
+                "type": "author",
+                "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+                "host": "https://newconnection-server.herokuapp.com/",
+                "displayName": "Dylan1",
+                "url": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+                "github": "",
+                "profileImage": "https://avatars.githubusercontent.com/u/69830467?v=4"
+            },
+            "comment": "not much",
+            "contentType": "text/markdown",
+            "published": "2021-11-08T19:41:28.289786Z",
+            "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34/posts/5df84d8f-d559-4000-8ede-6fe2debecbfe/comments/28324e52-46f1-440f-8523-fa126249a639"
+        }
+    ]
+}
+```
+
+---
