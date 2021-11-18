@@ -1,7 +1,10 @@
-Hostname: newconnection.ca
+## Hostname 
+newconnection.ca
 
 ## Authors
+
 **GET** `/api/v1/terms`
+
 
 Response:
 ```yaml
