@@ -273,3 +273,35 @@ Example like object:
     }
 ```
 ---
+
+## Liked
+
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/liked/`
+
+**Available Methods**\
+* `GET` - Get list of what public things the author liked (list of likes originating from this author)\
+
+Example liked object:
+
+```json
+{
+    "type": "liked",
+    "items": [
+        {
+            "context": "https://www.w3.org/ns/activitystreams",
+            "summary": "Dylan1 likes your post",
+            "type": "Like",
+            "author": {
+                "type": "author",
+                "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+                "host": "https://newconnection-server.herokuapp.com/",
+                "displayName": "Dylan1",
+                "url": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+                "github": "",
+                "profileImage": "https://avatars.githubusercontent.com/u/69830467?v=4"
+            },
+            "object": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34/posts/5df84d8f-d559-4000-8ede-6fe2debecbfe"
+        }
+    ]
+}
+```
