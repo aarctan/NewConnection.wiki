@@ -305,3 +305,40 @@ Example liked object:
     ]
 }
 ```
+---
+
+## Inbox
+
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/inbox/`
+
+**Available Methods**\
+* `GET` - If authenticated, get the list of posts sent to the {AUTHOR_ID}\
+* `POST` - Send a post to the author. A post can either be a 'post', 'follow' or 'like'\
+* `DELETE` - clear the inbox
+
+**Query Parameters**\
+`page`: How many pages\
+`size`: how big is a page
+Example liked object:
+
+```json
+{
+    "type": "liked",
+    "items": [
+        {
+            "context": "https://www.w3.org/ns/activitystreams",
+            "summary": "Dylan1 likes your post",
+            "type": "Like",
+            "author": {
+                "type": "author",
+                "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+                "host": "https://newconnection-server.herokuapp.com/",
+                "displayName": "Dylan1",
+                "url": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+                "github": "",
+                "profileImage": "https://avatars.githubusercontent.com/u/69830467?v=4"
+            },
+            "object": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34/posts/5df84d8f-d559-4000-8ede-6fe2debecbfe"
+        }
+    ]
+}
