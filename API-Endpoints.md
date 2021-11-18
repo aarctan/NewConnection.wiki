@@ -241,17 +241,17 @@ Response:
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/inbox/`
 
 **Available Methods**\
-`POST` - Send a like object to {AUTHOR_ID}\
+* `POST` - Send a like object to {AUTHOR_ID}\
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}/likes/`
 
 **Available Methods**\
-`GET` - Get a list of likes from author others on the author_ids post\
+* `GET` - Get a list of likes from author others on the author_ids post\
 
 **URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}/likes/`
 
 **Available Methods**\
-`GET` - Get a list of likes from a comment on a specific post\
+* `GET` - Get a list of likes from a comment on a specific post\
 
 Example like object:
 
