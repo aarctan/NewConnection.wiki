@@ -1,20 +1,37 @@
 ## Hostname 
-newconnection.ca
+newconnection-server.herokuapp.com
 
 ## Authors
 
-**GET** `/api/v1/terms`
+**GET** `https://newconnection-server.herokuapp.com/api/v1/authors/`
 
+**Query Parameters**\
+`page`: How many pages
+`size`: how big is a page
 
 Response:
-```yaml
+```json
 {
-  "objects": [
-    <term object 1>,
-    <term object 2>,
-    ...,
-    <term object n>
-  ]
+    "type": "authors",
+    "items": [
+        {
+            "type": "author",
+            "id": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e",
+            "host": "https://newconnection-server.herokuapp.com/",
+            "displayName": "Muhammad",
+            "url": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e",
+            "github": "",
+            "profileImage": "https://avatars.githubusercontent.com/u/83198532?v=4"
+        },
+        {
+            "type": "author",
+            "id": "https://newconnection-server.herokuapp.com/api/v1/author/f2a3be3c-52f0-410a-9919-8ad576518d07",
+            "host": "https://newconnection-server.herokuapp.com/",
+            "displayName": "Zi",
+            "url": "https://newconnection-server.herokuapp.com/api/v1/author/f2a3be3c-52f0-410a-9919-8ad576518d07",
+            "github": "",
+            "profileImage": "https://i.imgur.com/7MUSXf9.png"
+        }
 }
 ```
 
