@@ -235,3 +235,41 @@ Response:
 ```
 
 ---
+
+## Likes
+
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/inbox/`
+
+**Available Methods**\
+`POST` - Send a like object to {AUTHOR_ID}\
+
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}/likes/`
+
+**Available Methods**\
+`GET` - Get a list of likes from author others on the author_ids post\
+
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}/likes/`
+
+**Available Methods**\
+`GET` - Get a list of likes from a comment on a specific post\
+
+Example like object:
+
+```json
+    {
+        "context": "https://www.w3.org/ns/activitystreams",
+        "summary": "Muhammad likes your post",
+        "type": "Like",
+        "author": {
+            "type": "author",
+            "id": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e",
+            "host": "https://newconnection-server.herokuapp.com/",
+            "displayName": "Muhammad",
+            "url": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e",
+            "github": "",
+            "profileImage": "https://avatars.githubusercontent.com/u/83198532?v=4"
+        },
+        "object": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e/posts/5df84d8f-d559-4000-8ede-6fe2debecbfe"
+    }
+```
+---
