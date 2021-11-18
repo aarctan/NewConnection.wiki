@@ -319,26 +319,35 @@ Example liked object:
 **Query Parameters**\
 `page`: How many pages\
 `size`: how big is a page
-Example liked object:
+
+
+Response:
 
 ```json
 {
-    "type": "liked",
-    "items": [
+    "type": "inbox",
+    "author": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+    "items":[
         {
-            "context": "https://www.w3.org/ns/activitystreams",
-            "summary": "Dylan1 likes your post",
-            "type": "Like",
-            "author": {
+            "type": "Follow",
+            "summary": "Muhammad wants to follow you",
+            "actor": {
                 "type": "author",
-                "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+                "id": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e",
                 "host": "https://newconnection-server.herokuapp.com/",
-                "displayName": "Dylan1",
-                "url": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+                "displayName": "Muhammad",
+                "url": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e",
                 "github": "",
-                "profileImage": "https://avatars.githubusercontent.com/u/69830467?v=4"
-            },
-            "object": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34/posts/5df84d8f-d559-4000-8ede-6fe2debecbfe"
+                "profileImage": "https://avatars.githubusercontent.com/u/83198532?v=4"
+              },
+           "object": {
+                "type": "author",
+                "id": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e",
+                "host": "https://newconnection-server.herokuapp.com/",
+                "displayName": "Muhammad",
+                "url": "https://newconnection-server.herokuapp.com/api/v1/author/af215541-39cf-4b36-ab55-c04360116a3e",
+                "github": "",
+                "profileImage": "https://avatars.githubusercontent.com/u/83198532?v=4"
+             }
         }
-    ]
 }
