@@ -1,12 +1,15 @@
 ## Hostname 
-newconnection-server.herokuapp.com
+`newconnection-server.herokuapp.com`
 
 ## Authors
 
-**GET** `https://newconnection-server.herokuapp.com/api/v1/authors/`
+**URL** `https://newconnection-server.herokuapp.com/api/v1/authors/`
+
+**Available Methods**\
+`GET` - Retrieve all profiles on the server paginated
 
 **Query Parameters**\
-`page`: How many pages
+`page`: How many pages\
 `size`: how big is a page
 
 Response:
@@ -32,77 +35,96 @@ Response:
             "github": "",
             "profileImage": "https://i.imgur.com/7MUSXf9.png"
         }
-}
-```
-
----
-
-**GET** `/api/v1/courses/`
-
-**Query Parameters**\
-`term`: Term ID (e.g. 1770) to get courses for
-
-Response:
-
-```yaml
-{
-  "objects": [
-    <course object 1>,
-    <course object 2>,
-    ...,
-    <course object n>
-  ]
-}
-```
-
-Example: `/api/v1/courses/?term=1770`
-
----
-
-**GET** `/api/v1/gen-schedules/`
-
-**Query Parameters**\
-`term`: Term ID (e.g. 1770) to get courses for\
-`courses`: Array of course IDs\
-`prefs`: Array indicating the desired preferences for schedule ranking.
-
-The preferences array takes the following form:\
-index `0`: Evening classes considered (1) or not (0)\
-index `1`: Online classes considered (1) or not (0)\
-index `2`: Preferred start time for classes, e.g. `10:00 AM`\
-index `3`: Preferred hours of class before a break, e.g. `2`\
-index `4`: Number of schedules to display, e.g. `30`
-
-Response:
-
-```yaml
-{
-  "objects": {
-    "aliases": {
-      alias_key_1: [
-        [
-          <class id>,
-          <class component>
-        ],
-        <alias tuple 2>,
-        ...,
-        <alias tuple n>
-      ]
-      <alias 2>,
-      ...,
-      <alias n>
-    }
-    "schedules": [
-      [
-        <class object>,
-        <class object>,
-        ...,
-        <class object>
-      ],
-      <schedule array 2>,
-      ...,
-      <schedule array n>
     ]
-  }
+}
+```
+
+---
+## Author
+
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/`
+
+**Available Methods**\
+`GET` - retrieve their profile\
+`POST` - update profile
+
+Response:
+
+```json
+{
+    "type": "author",
+    "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+    "host": "https://newconnection-server.herokuapp.com/",
+    "displayName": "Dylan1",
+    "url": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+    "github": "",
+    "profileImage": "https://avatars.githubusercontent.com/u/69830467?v=4"
+}
+```
+
+---
+
+## Followers
+
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/followers`
+
+**Available Methods**\
+`GET` -  Get a list of authors who are their followers
+
+Response:
+
+```json
+{
+    "type": "followers",
+    "items": [
+        {
+            "type": "author",
+            "id": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+            "host": "https://newconnection-server.herokuapp.com/",
+            "displayName": "Dylan1",
+            "url": "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34",
+            "github": "",
+            "profileImage": "https://avatars.githubusercontent.com/u/69830467?v=4"
+        }
+    ]
+}
+ 
+**URL** `https://newconnection-server.herokuapp.com/api/v1/author/{AUTHOR_ID}/followers`
+
+**Available Methods**\
+`GET` - Check if follower (This returns 'True' or 'False')\
+`PUT` - Add a follower (must be authenticated)
+`DELETE` - Remove a follower
+
+---
+
+## Friend Request
+
+`This allows someone to follow you, so you can send them your posts. This will be sent to the users inbox.`
+
+Format of friend request:
+
+```json
+{
+    "type": "Follow",      
+    "summary":"Dylan1 wants to follow you",
+    "actor":{
+        displayName: "Dylan1"
+        github: ""
+        host: "https://newconnection-server.herokuapp.com/"
+        id: "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34"
+        profileImage: "https://avatars.githubusercontent.com/u/69830467?v=4"
+        type: "author"
+        url: "https://newconnection-server.herokuapp.com/api/v1/author/1802a2d2-4fb8-4ddc-a0cf-9594d4f17c34"
+    },
+    "object":{
+        displayName: "Neel"
+        github: ""
+        host: "https://newconnection-server.herokuapp.com/"
+        id: "https://newconnection-server.herokuapp.com/api/v1/author/fc4ee737-3b44-4340-bece-e09868bba257"
+        profileImage: "https://avatars.githubusercontent.com/u/44443467?v=4"
+        type: "author"
+        url: "https://newconnection-server.herokuapp.com/api/v1/author/fc4ee737-3b44-4340-bece-e09868bba257"
+    }
 }
 ```
