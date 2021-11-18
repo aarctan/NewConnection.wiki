@@ -1,3 +1,6 @@
+Hostname: newconnection.ca
+
+## Authors
 **GET** `/api/v1/terms`
 
 Response:
